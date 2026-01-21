@@ -1,0 +1,17 @@
+[
+    {"nome_cientifico": "Amburana cearensis", "nome_popular": "Amburana-de-cheiro", "epitetos": ["cearensis"], "status_conservacao": "Não ameaçada"},
+    {"nome_cientifico": "Mimosa caesalpiniifolia", "nome_popular": "Sabiá", "epitetos": ["caesalpiniifolia"], "status_conservacao": "Não ameaçada"},
+    {"nome_cientifico": "Anadenanthera colubrina", "nome_popular": "Angico", "epitetos": ["colubrina"], "status_conservacao": "Não ameaçada"},
+    {"nome_cientifico": "Tabebuia aurea", "nome_popular": "Ipê-amarelo", "epitetos": ["aurea"], "status_conservacao": "Não ameaçada"},
+    {"nome_cientifico": "Cereus jamacaru", "nome_popular": "Mandacaru", "epitetos": ["jamacaru"], "status_conservacao": "Não ameaçada"},
+    {"nome_cientifico": "Caesalpinia ferrea", "nome_popular": "Pau-ferro", "epitetos": ["ferrea"], "status_conservacao": "Não ameaçada"},
+    {"nome_cientifico": "Pilosocereus gounellei", "nome_popular": "Xique-xique", "epitetos": ["gounellei"], "status_conservacao": "Não ameaçada"},
+    {"nome_cientifico": "Bromelia laciniosa", "nome_popular": "Macambira", "epitetos": ["laciniosa"], "status_conservacao": "Não ameaçada"},
+    {"nome_cientifico": "Cenostigma nordestinum", "nome_popular": "Canafístula", "epitetos": ["nordestinum"], "status_conservacao": "Não ameaçada"},
+    {"nome_cientifico": "Handroanthus impetiginosus", "nome_popular": "Ipê-roxo", "epitetos": ["impetiginosus"], "status_conservacao": "Não ameaçada"},
+    {"nome_cientifico": "Croton blanchetianus", "nome_popular": "Marmeleiro", "epitetos": ["blanchetianus"], "status_conservacao": "Não ameaçada"},
+    {"nome_cientifico": "Aspidosperma pyrifolium", "nome_popular": "Pereiro", "epitetos": ["pyrifolium"], "status_conservacao": "Não ameaçada"},
+    {"nome_cientifico": "Jatropha mollissima", "nome_popular": "Pinhão-bravo", "epitetos": ["mollissima"], "status_conservacao": "Não ameaçada"},
+    {"nome_cientifico": "Maytenus rigida", "nome_popular": "Bom-nome", "epitetos": ["rigida"], "status_conservacao": "Não ameaçada"},
+    {"nome_cientifico": "Ziziphus joazeiro", "nome_popular": "Juazeiro", "epitetos": ["joazeiro"], "status_conservacao": "Não ameaçada"}
+]

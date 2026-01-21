@@ -1,0 +1,85 @@
+{
+	"id": 1,
+	"nome": "Chave Caatinga Vale do Curu",
+	"descricao": "Chave dicotômica para identificação de plantas da Caatinga no Vale do Curu.",
+	"no_inicial": 1,
+	"nos": [
+		{"id": 1, "pergunta": "O caule é suculento?", "nivel": 1, "opcoes": [
+			{"id": 1, "descricao": "Sim", "criterio_morfologico": "Caule suculento", "proximo_no": 2},
+			{"id": 2, "descricao": "Não", "criterio_morfologico": "Caule não suculento", "proximo_no": 3}
+		]},
+		{"id": 2, "pergunta": "Possui espinhos evidentes?", "nivel": 2, "opcoes": [
+			{"id": 3, "descricao": "Sim", "criterio_morfologico": "Com espinhos", "proximo_no": 7},
+			{"id": 4, "descricao": "Não", "criterio_morfologico": "Sem espinhos", "resultado": 2}
+		]},
+		{"id": 3, "pergunta": "As folhas são compostas?", "nivel": 2, "opcoes": [
+			{"id": 5, "descricao": "Sim", "criterio_morfologico": "Folhas compostas", "proximo_no": 4},
+			{"id": 6, "descricao": "Não", "criterio_morfologico": "Folhas simples", "proximo_no": 5}
+		]},
+		{"id": 4, "pergunta": "Os folíolos são pequenos e numerosos?", "nivel": 3, "opcoes": [
+			{"id": 7, "descricao": "Sim", "criterio_morfologico": "Folíolos pequenos", "resultado": 3},
+			{"id": 8, "descricao": "Não", "criterio_morfologico": "Folíolos grandes", "proximo_no": 8}
+		]},
+		{"id": 5, "pergunta": "A árvore exala cheiro forte?", "nivel": 3, "opcoes": [
+			{"id": 9, "descricao": "Sim", "criterio_morfologico": "Cheiro forte", "resultado": 5},
+			{"id": 10, "descricao": "Não", "criterio_morfologico": "Sem cheiro forte", "proximo_no": 6}
+		]},
+		{"id": 6, "pergunta": "A casca é rugosa e acinzentada?", "nivel": 4, "opcoes": [
+			{"id": 11, "descricao": "Sim", "criterio_morfologico": "Casca rugosa", "resultado": 6},
+			{"id": 12, "descricao": "Não", "criterio_morfologico": "Casca lisa", "proximo_no": 9}
+		]},
+		{"id": 7, "pergunta": "O caule é ramificado?", "nivel": 3, "opcoes": [
+			{"id": 13, "descricao": "Sim", "criterio_morfologico": "Caule ramificado", "resultado": 8},
+			{"id": 14, "descricao": "Não", "criterio_morfologico": "Caule não ramificado", "resultado": 1}
+		]},
+		{"id": 8, "pergunta": "O tronco exala cheiro forte?", "nivel": 4, "opcoes": [
+			{"id": 15, "descricao": "Sim", "criterio_morfologico": "Tronco cheiro forte", "resultado": 9},
+			{"id": 16, "descricao": "Não", "criterio_morfologico": "Tronco sem cheiro forte", "proximo_no": 10}
+		]},
+		{"id": 9, "pergunta": "A árvore tem flores amarelas?", "nivel": 5, "opcoes": [
+			{"id": 17, "descricao": "Sim", "criterio_morfologico": "Flores amarelas", "resultado": 7},
+			{"id": 18, "descricao": "Não", "criterio_morfologico": "Sem flores amarelas", "proximo_no": 11}
+		]},
+		{"id": 10, "pergunta": "Os folíolos são arredondados?", "nivel": 5, "opcoes": [
+			{"id": 19, "descricao": "Sim", "criterio_morfologico": "Folíolos arredondados", "resultado": 4},
+			{"id": 20, "descricao": "Não", "criterio_morfologico": "Folíolos não arredondados", "resultado": 6}
+		]},
+		{"id": 11, "pergunta": "A árvore tem flores roxas?", "nivel": 6, "opcoes": [
+			{"id": 21, "descricao": "Sim", "criterio_morfologico": "Flores roxas", "resultado": 10},
+			{"id": 22, "descricao": "Não", "criterio_morfologico": "Sem flores roxas", "proximo_no": 12}
+		]},
+		{"id": 12, "pergunta": "As folhas são simples e pequenas?", "nivel": 7, "opcoes": [
+			{"id": 23, "descricao": "Sim", "criterio_morfologico": "Folhas simples pequenas", "resultado": 14},
+			{"id": 24, "descricao": "Não", "criterio_morfologico": "Folhas não simples pequenas", "proximo_no": 13}
+		]},
+		{"id": 13, "pergunta": "As folhas são simples e grandes?", "nivel": 8, "opcoes": [
+			{"id": 25, "descricao": "Sim", "criterio_morfologico": "Folhas simples grandes", "resultado": 12},
+			{"id": 26, "descricao": "Não", "criterio_morfologico": "Folhas não simples grandes", "proximo_no": 14}
+		]},
+		{"id": 14, "pergunta": "O fruto é uma cápsula espinhosa?", "nivel": 9, "opcoes": [
+			{"id": 27, "descricao": "Sim", "criterio_morfologico": "Fruto cápsula espinhosa", "resultado": 13},
+			{"id": 28, "descricao": "Não", "criterio_morfologico": "Fruto não cápsula espinhosa", "proximo_no": 15}
+		]},
+		{"id": 15, "pergunta": "O tronco é esbranquiçado?", "nivel": 10, "opcoes": [
+			{"id": 29, "descricao": "Sim", "criterio_morfologico": "Tronco esbranquiçado", "resultado": 15},
+			{"id": 30, "descricao": "Não", "criterio_morfologico": "Tronco não esbranquiçado", "resultado": 11}
+		]}
+	],
+	"resultados": [
+		{"id": 1, "nome_cientifico": "Cereus jamacaru", "nome_popular": "Mandacaru", "descricao": "Cacto de caule suculento, não ramificado, com espinhos evidentes."},
+		{"id": 2, "nome_cientifico": "Bromelia laciniosa", "nome_popular": "Macambira", "descricao": "Planta de caule suculento sem espinhos."},
+		{"id": 3, "nome_cientifico": "Mimosa caesalpiniifolia", "nome_popular": "Sabiá", "descricao": "Árvore de folhas compostas com folíolos pequenos e numerosos."},
+		{"id": 4, "nome_cientifico": "Anadenanthera colubrina", "nome_popular": "Angico", "descricao": "Árvore de folhas compostas com folíolos grandes e arredondados."},
+		{"id": 5, "nome_cientifico": "Amburana cearensis", "nome_popular": "Amburana-de-cheiro", "descricao": "Árvore de folhas simples e cheiro forte."},
+		{"id": 6, "nome_cientifico": "Caesalpinia ferrea", "nome_popular": "Pau-ferro", "descricao": "Árvore de casca rugosa e acinzentada ou folíolos não arredondados."},
+		{"id": 7, "nome_cientifico": "Tabebuia aurea", "nome_popular": "Ipê-amarelo", "descricao": "Árvore de casca lisa e flores amarelas."},
+		{"id": 8, "nome_cientifico": "Pilosocereus gounellei", "nome_popular": "Xique-xique", "descricao": "Cacto de caule suculento, ramificado, com espinhos evidentes."},
+		{"id": 9, "nome_cientifico": "Cenostigma nordestinum", "nome_popular": "Canafístula", "descricao": "Árvore de folhas compostas, tronco com cheiro forte."},
+		{"id": 10, "nome_cientifico": "Handroanthus impetiginosus", "nome_popular": "Ipê-roxo", "descricao": "Árvore de flores roxas."},
+		{"id": 11, "nome_cientifico": "Croton blanchetianus", "nome_popular": "Marmeleiro", "descricao": "Árvore de tronco não esbranquiçado."},
+		{"id": 12, "nome_cientifico": "Aspidosperma pyrifolium", "nome_popular": "Pereiro", "descricao": "Árvore de folhas simples e grandes."},
+		{"id": 13, "nome_cientifico": "Jatropha mollissima", "nome_popular": "Pinhão-bravo", "descricao": "Árvore de fruto cápsula espinhosa."},
+		{"id": 14, "nome_cientifico": "Maytenus rigida", "nome_popular": "Bom-nome", "descricao": "Árvore de folhas simples e pequenas."},
+		{"id": 15, "nome_cientifico": "Ziziphus joazeiro", "nome_popular": "Juazeiro", "descricao": "Árvore de tronco esbranquiçado."}
+	]
+}
